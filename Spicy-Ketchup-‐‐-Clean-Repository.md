@@ -9,7 +9,7 @@ Anyways, the point of this in particular is to convey how to upload files to the
 
 My first suggestion is opening a new repository in the organization, if there is not already a repository for the files in question. As of this point in time, this is the only repository open so you _should_ open a new repository.
 
-Once the repository has been created, you're going to want to ensure you're in the actual repository page and can see the little green button that says "<CODE>" and the gray button that says "Add file"
+Once the repository has been created, you're going to want to ensure you're in the actual repository page and can see the little green button that says <"CODE"> and the gray button that says "Add file"
 
 Click add file and select upload files.
 
